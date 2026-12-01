@@ -1,0 +1,66 @@
+{
+  "method": "GET",
+  "parameters": [
+    {
+      "name": "continuation_token",
+      "in": "query",
+      "required": true,
+      "type": "string",
+      "descriptionZh": "回复的continuation token（从一级评论的reply_continuation_token字段获取）",
+      "descriptionEn": "Reply continuation token from first-level comment",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "description": "回复的continuation token（从一级评论的reply_continuation_token字段获取）/Reply continuation token from first-level comment",
+        "title": "Continuation Token"
+      }
+    },
+    {
+      "name": "language_code",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "语言代码（如zh-CN, en-US等）",
+      "descriptionEn": "Language code",
+      "example": "zh-CN",
+      "schema": {
+        "type": "string",
+        "description": "语言代码（如zh-CN, en-US等）/Language code",
+        "default": "zh-CN",
+        "title": "Language Code"
+      }
+    },
+    {
+      "name": "country_code",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "国家代码（如US, JP等）",
+      "descriptionEn": "Country code",
+      "example": "US",
+      "schema": {
+        "type": "string",
+        "description": "国家代码（如US, JP等）/Country code",
+        "default": "US",
+        "title": "Country Code"
+      }
+    },
+    {
+      "name": "need_format",
+      "in": "query",
+      "required": false,
+      "type": "boolean",
+      "descriptionZh": "是否需要清洗数据，提取关键内容，移除冗余数据",
+      "descriptionEn": "Whether to clean and format the data",
+      "example": "",
+      "schema": {
+        "type": "boolean",
+        "description": "是否需要清洗数据，提取关键内容，移除冗余数据/Whether to clean and format the data",
+        "default": true,
+        "title": "Need Format"
+      }
+    }
+  ],
+  "requestBodyRequired": false,
+  "requestBodySchema": null
+}
